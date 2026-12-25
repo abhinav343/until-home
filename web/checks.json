@@ -1,0 +1,147 @@
+{
+ "ranking": {
+  "as listed": {
+   "auc": 0.7268,
+   "topFifth": 0.5464,
+   "ci": [
+    0.5103,
+    0.5832
+   ],
+   "gain": [
+    0.1029,
+    0.1504
+   ]
+  },
+  "pet facts, same model": {
+   "auc": 0.7114,
+   "topFifth": 0.5217,
+   "ci": [
+    0.4862,
+    0.5548
+   ],
+   "gain": [
+    0.0793,
+    0.1221
+   ]
+  },
+  "pet facts, refit": {
+   "auc": 0.7103,
+   "topFifth": 0.5247,
+   "ci": [
+    0.4916,
+    0.5548
+   ],
+   "gain": [
+    0.0831,
+    0.1244
+   ]
+  },
+  "species and age": {
+   "auc": 0.6443,
+   "topFifth": 0.4193,
+   "ci": [
+    0.3918,
+    0.4519
+   ],
+   "gain": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "gaming": {
+  "one photo, under 10 words": {
+   "oddsUp": 0.0876,
+   "placesUp": 0.1466
+  }
+ },
+ "waited": {
+  "8 days": {
+   "pets": 11493,
+   "auc": 0.7082,
+   "real": 0.3652,
+   "updated": 0.3689,
+   "notUpdated": 0.301,
+   "predicted": [
+    0.147,
+    0.242,
+    0.339,
+    0.467,
+    0.65
+   ],
+   "actual": [
+    0.153,
+    0.26,
+    0.321,
+    0.461,
+    0.63
+   ]
+  },
+  "31 days": {
+   "pets": 7456,
+   "auc": 0.6796,
+   "real": 0.5629,
+   "updated": 0.5679,
+   "notUpdated": 0.3333,
+   "predicted": [
+    0.309,
+    0.468,
+    0.577,
+    0.681,
+    0.805
+   ],
+   "actual": [
+    0.352,
+    0.477,
+    0.554,
+    0.657,
+    0.775
+   ]
+  }
+ },
+ "budget": {
+  "top fifth": {
+   "realDays": 68.2,
+   "model": 68.8,
+   "flat": 47.0,
+   "speciesAge": 57.2
+  },
+  "bottom fifth": {
+   "realDays": 30.0,
+   "model": 29.9,
+   "flat": 46.9,
+   "speciesAge": 39.7
+  },
+  "all": {
+   "realDays": 47.0,
+   "model": 47.0,
+   "flat": 47.0,
+   "speciesAge": 46.9
+  },
+  "ci top fifth": {
+   "model": [
+    -0.0175,
+    0.0409
+   ],
+   "flat": [
+    -0.3326,
+    -0.2876
+   ],
+   "speciesAge": [
+    -0.1864,
+    -0.1324
+   ]
+  },
+  "error per pet, days": {
+   "model": 31.4,
+   "flat": 35.4,
+   "speciesAge": 33.3
+  }
+ },
+ "rescuers": {
+  "count": 200,
+  "over2": 0.1,
+  "over3": 0.065,
+  "sd": 2.45
+ }
+}

@@ -1,0 +1,1562 @@
+[
+ {
+  "profile": {
+   "species": "dog",
+   "age": 97,
+   "photos": 0,
+   "fee": 151,
+   "words": 29,
+   "gender": "female",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.1219058718746905,
+   0.16773816214571335,
+   0.710355965979596
+  ],
+  "rank": 0.22636439673554207
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 5,
+   "photos": 0,
+   "fee": 0,
+   "words": 1,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "medium",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.01678698354359986,
+   0.9832130164564
+  ],
+  "rank": 0.8990518781969263
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 108,
+   "photos": 10,
+   "fee": 151,
+   "words": 1,
+   "gender": "female",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.2959277375480786,
+   0.3689316123997428,
+   0.33514065005217863
+  ],
+  "rank": 0.3183360279213764
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 32,
+   "photos": 4,
+   "fee": 400,
+   "words": 1,
+   "gender": "male",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "yes",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.6443713220649976,
+   0.3556286779350024
+  ],
+  "rank": 0.21997569782740162
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 105,
+   "photos": 3,
+   "fee": 0,
+   "words": 80,
+   "gender": "mixed",
+   "size": "large",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.02852765862911549,
+   0.2275705032735518,
+   0.25494787050803913,
+   0.23551016944472308,
+   0.25344379814457046
+  ],
+  "rank": 0.2666378605497579
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 39,
+   "photos": 3,
+   "fee": 151,
+   "words": 1,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.16756455434481124,
+   0.8324354456551887
+  ],
+  "rank": 0.7173930876534328
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 28,
+   "photos": 0,
+   "fee": 1,
+   "words": 1,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.02109520259101479,
+   0.05368355140442805,
+   0.030477528734770047,
+   0.03420410442436056,
+   0.8605396128454265
+  ],
+  "rank": 0.4233294684315157
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 112,
+   "photos": 11,
+   "fee": 0,
+   "words": 160,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "unsure",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.16792697431751752,
+   0.8320730256824825
+  ],
+  "rank": 0.93005418649505
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 67,
+   "photos": 8,
+   "fee": 0,
+   "words": 10,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "long",
+   "vaccinated": "unsure",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.04248261501032968,
+   0.19181414984062448,
+   0.25367551077448297,
+   0.36034501001302943,
+   0.1516827143615334
+  ],
+  "rank": 0.1853409607858539
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 77,
+   "photos": 8,
+   "fee": 0,
+   "words": 1,
+   "gender": "mixed",
+   "size": "large",
+   "fur": "medium",
+   "vaccinated": "unsure",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.0025988608625390867,
+   0.009813639651847197,
+   0.03444332498667178,
+   0.11113894988490082,
+   0.842005224614041
+  ],
+  "rank": 0.8787246016437513
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 47,
+   "photos": 2,
+   "fee": 151,
+   "words": 160,
+   "gender": "female",
+   "size": "small",
+   "fur": "long",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.18036892408183877,
+   0.8196310759181612
+  ],
+  "rank": 0.7796297429243306
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 87,
+   "photos": 4,
+   "fee": 151,
+   "words": 1,
+   "gender": "male",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.39681183234287826,
+   0.25444588846314387,
+   0.34874227919397793
+  ],
+  "rank": 0.21444424576614507
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 58,
+   "photos": 7,
+   "fee": 400,
+   "words": 80,
+   "gender": "male",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.3904264152426734,
+   0.2745404240056707,
+   0.33503316075165585
+  ],
+  "rank": 0.33029481982071
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 113,
+   "photos": 8,
+   "fee": 400,
+   "words": 30,
+   "gender": "male",
+   "size": "small",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.013509172937180467,
+   0.046145199292155985,
+   0.14726709804299723,
+   0.21501201956804766,
+   0.5780665101596187
+  ],
+  "rank": 0.5941176058186114
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 49,
+   "photos": 4,
+   "fee": 0,
+   "words": 1,
+   "gender": "mixed",
+   "size": "large",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.05929297643251766,
+   0.21664040468219917,
+   0.21136444218755285,
+   0.25451731211793094,
+   0.2581848645797994
+  ],
+  "rank": 0.2066335688155854
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 59,
+   "photos": 6,
+   "fee": 51,
+   "words": 80,
+   "gender": "male",
+   "size": "large",
+   "fur": "long",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.018353306611821572,
+   0.13936811684042927,
+   0.294075564109936,
+   0.26489214816740864,
+   0.2833108642704045
+  ],
+  "rank": 0.24068223394754829
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 0,
+   "photos": 9,
+   "fee": 0,
+   "words": 79,
+   "gender": "female",
+   "size": "small",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.521469636592168,
+   0.46202455985516605,
+   0.01650580355266581
+  ],
+  "rank": 0.02852957276172893
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 80,
+   "photos": 4,
+   "fee": 151,
+   "words": 9,
+   "gender": "female",
+   "size": "small",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.13075519045189155,
+   0.8692448095481085
+  ],
+  "rank": 0.7725696273603664
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 60,
+   "photos": 2,
+   "fee": 150,
+   "words": 80,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.0021682871542724525,
+   0.01617132360828887,
+   0.05533543749808179,
+   0.0772015493429999,
+   0.849123402396357
+  ],
+  "rank": 0.7781488536639191
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 24,
+   "photos": 3,
+   "fee": 0,
+   "words": 300,
+   "gender": "male",
+   "size": "small",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.35586318500412695,
+   0.3212014014393094,
+   0.3229354135565637
+  ],
+  "rank": 0.362633716470071
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 50,
+   "photos": 3,
+   "fee": 150,
+   "words": 1,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.03094994919991897,
+   0.05652790204569966,
+   0.9125221487543814
+  ],
+  "rank": 0.8194475178721567
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 99,
+   "photos": 5,
+   "fee": 0,
+   "words": 80,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "medium",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.054534255778127406,
+   0.14919184835762317,
+   0.10963032789481557,
+   0.12563338848629468,
+   0.5610101794831391
+  ],
+  "rank": 0.6298943260327867
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 59,
+   "photos": 9,
+   "fee": 0,
+   "words": 9,
+   "gender": "male",
+   "size": "large",
+   "fur": "medium",
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.04302671882203355,
+   0.16890379469611597,
+   0.23573193497285705,
+   0.31973940053344907,
+   0.23259815097554445
+  ],
+  "rank": 0.25265383536441127
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 67,
+   "photos": 4,
+   "fee": 50,
+   "words": 160,
+   "gender": "female",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "unsure",
+   "dewormed": "no",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.35454971880167835,
+   0.31888182724245173,
+   0.3265684539558699
+  ],
+  "rank": 0.3278411234615877
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 74,
+   "photos": 11,
+   "fee": 0,
+   "words": 10,
+   "gender": "female",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.8526837384443603,
+   0.14731626155563962
+  ],
+  "rank": 0.2654389966373252
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 115,
+   "photos": 0,
+   "fee": 1,
+   "words": 300,
+   "gender": "female",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.0036419747726254637,
+   0.007341902861689824,
+   0.02235310090726371,
+   0.037295700596244465,
+   0.9293673208621764
+  ],
+  "rank": 0.7119707021930612
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 104,
+   "photos": 4,
+   "fee": 0,
+   "words": 10,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.3730606028788457,
+   0.6269393971211543
+  ],
+  "rank": 0.6073231469642939
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 60,
+   "photos": 0,
+   "fee": 51,
+   "words": 1,
+   "gender": "female",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "bands": [
+   0.0121479026732786,
+   0.011130805508531462,
+   0.014695091631428072,
+   0.02801209931979177,
+   0.9340141008669701
+  ],
+  "rank": 0.5663803299559104
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 88,
+   "photos": 5,
+   "fee": 1,
+   "words": 29,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.2983837893059778,
+   0.31794631299636106,
+   0.38366989769766113
+  ],
+  "rank": 0.37890098961204677
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 21,
+   "photos": 9,
+   "fee": 0,
+   "words": 30,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.4299159700072444,
+   0.5700840299927556
+  ],
+  "rank": 0.7508494811680482
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 107,
+   "photos": 9,
+   "fee": 0,
+   "words": 10,
+   "gender": "female",
+   "size": "large",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.2774763717627601,
+   0.37145427807468884,
+   0.35106935016255103
+  ],
+  "rank": 0.4724753023502452
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 94,
+   "photos": 2,
+   "fee": 1,
+   "words": 160,
+   "gender": "female",
+   "size": "small",
+   "fur": "medium",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.3127190450503893,
+   0.6872809549496108
+  ],
+  "rank": 0.672336325500038
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 58,
+   "photos": 3,
+   "fee": 50,
+   "words": 9,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.287498310044193,
+   0.30206734285817,
+   0.41043434709763704
+  ],
+  "rank": 0.29379248699736626
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 43,
+   "photos": 9,
+   "fee": 0,
+   "words": 30,
+   "gender": "male",
+   "size": "large",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.3421145777215882,
+   0.2857109694609735,
+   0.3721744528174384
+  ],
+  "rank": 0.5075677955735861
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 3,
+   "photos": 11,
+   "fee": 0,
+   "words": 80,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.021444311660868555,
+   0.10005713967661545,
+   0.2147746673234803,
+   0.315331485228578,
+   0.3483923961104576
+  ],
+  "rank": 0.47783976140778905
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 49,
+   "photos": 0,
+   "fee": 151,
+   "words": 160,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.0032791806311096394,
+   0.00441465895241214,
+   0.016862017099761713,
+   0.026904500665564934,
+   0.9485396426511516
+  ],
+  "rank": 0.7388019463004649
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 58,
+   "photos": 1,
+   "fee": 0,
+   "words": 79,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "long",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "bands": [
+   0.041035105109055794,
+   0.16646564012811782,
+   0.17809229417717076,
+   0.21718313170139614,
+   0.39722382888425944
+  ],
+  "rank": 0.34552481988241107
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 48,
+   "photos": 4,
+   "fee": 150,
+   "words": 80,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.22646869412793802,
+   0.22432249349968159,
+   0.5492088123723804
+  ],
+  "rank": 0.43666442288270696
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 82,
+   "photos": 12,
+   "fee": 151,
+   "words": 1,
+   "gender": "female",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.22873339387354455,
+   0.7712666061264555
+  ],
+  "rank": 0.7965729095863499
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 60,
+   "photos": 11,
+   "fee": 51,
+   "words": 300,
+   "gender": "female",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "unsure",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.004375775388127699,
+   0.03371921104702386,
+   0.1254165673721973,
+   0.2447067942459403,
+   0.5917816519467108
+  ],
+  "rank": 0.6465940948306275
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 107,
+   "photos": 11,
+   "fee": 50,
+   "words": 0,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.3460757627226381,
+   0.3855260319556597,
+   0.2683982053217021
+  ],
+  "rank": 0.317328581977702
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 106,
+   "photos": 12,
+   "fee": 0,
+   "words": 80,
+   "gender": "female",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.2549455050603465,
+   0.4980810509405063,
+   0.2469734439991472
+  ],
+  "rank": 0.39714923460321927
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 94,
+   "photos": 1,
+   "fee": 0,
+   "words": 9,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "yes",
+   "dewormed": "unsure",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.19782026578189457,
+   0.2772492357987265,
+   0.5249304984193789
+  ],
+  "rank": 0.3892032485865298
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 23,
+   "photos": 10,
+   "fee": 1,
+   "words": 0,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.6832333342546973,
+   0.3167666657453027
+  ],
+  "rank": 0.358035238599607
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 29,
+   "photos": 5,
+   "fee": 151,
+   "words": 160,
+   "gender": "male",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.6080648154358888,
+   0.3919351845641113
+  ],
+  "rank": 0.41028169233284734
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 1,
+   "photos": 6,
+   "fee": 400,
+   "words": 80,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.5175378024447376,
+   0.4824621975552624
+  ],
+  "rank": 0.4687233901799685
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 44,
+   "photos": 5,
+   "fee": 51,
+   "words": 160,
+   "gender": "female",
+   "size": "large",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.12088935778718324,
+   0.10245059975855328,
+   0.7766600424542636
+  ],
+  "rank": 0.7617150826230195
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 10,
+   "photos": 9,
+   "fee": 151,
+   "words": 30,
+   "gender": "mixed",
+   "size": "large",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "bands": [
+   0.01314316778809827,
+   0.14484773160157913,
+   0.28611707029646183,
+   0.36493602482400767,
+   0.19095600548985306
+  ],
+  "rank": 0.19132647413949214
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 62,
+   "photos": 5,
+   "fee": 0,
+   "words": 9,
+   "gender": "female",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.12073187132176394,
+   0.18159049913866088,
+   0.6976776295395751
+  ],
+  "rank": 0.6799976670263302
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 29,
+   "photos": 2,
+   "fee": 150,
+   "words": 80,
+   "gender": "mixed",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "unsure",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.17396952967882054,
+   0.10886745869884151,
+   0.717163011622338
+  ],
+  "rank": 0.6121621597355702
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 70,
+   "photos": 5,
+   "fee": 0,
+   "words": 29,
+   "gender": "mixed",
+   "size": "large",
+   "fur": "medium",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 0
+  },
+  "bands": [
+   0.03658522289189064,
+   0.14943677785072854,
+   0.15975005103998277,
+   0.20233088721203493,
+   0.45189706100536303
+  ],
+  "rank": 0.46711836413288055
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 25,
+   "photos": 6,
+   "fee": 400,
+   "words": 0,
+   "gender": "male",
+   "size": "large",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.484766106973523,
+   0.2147066163117889,
+   0.300527276714688
+  ],
+  "rank": 0.26170323713437427
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 4,
+   "photos": 7,
+   "fee": 1,
+   "words": 29,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "unsure",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.07328881181246531,
+   0.9267111881875347
+  ],
+  "rank": 0.9273096563459085
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 53,
+   "photos": 2,
+   "fee": 0,
+   "words": 80,
+   "gender": "female",
+   "size": "medium",
+   "fur": "medium",
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "named",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.27446451520573756,
+   0.7255354847942624
+  ],
+  "rank": 0.7227768996028309
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 108,
+   "photos": 12,
+   "fee": 50,
+   "words": 1,
+   "gender": "male",
+   "size": "medium",
+   "fur": "long",
+   "vaccinated": "no",
+   "dewormed": "unsure",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "bands": [
+   0.02743815432241314,
+   0.18937431106051628,
+   0.25706334632880246,
+   0.3360575880532571,
+   0.19006660023501104
+  ],
+  "rank": 0.1790143260122764
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 79,
+   "photos": 12,
+   "fee": 151,
+   "words": 9,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "unsure",
+   "dewormed": "yes",
+   "neutered": "unsure",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.11304183242218487,
+   0.1924096992055474,
+   0.6945484683722677
+  ],
+  "rank": 0.6856252771006776
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 94,
+   "photos": 9,
+   "fee": 51,
+   "words": 160,
+   "gender": "female",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "no",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.23207811467103232,
+   0.7679218853289677
+  ],
+  "rank": 0.8460190521338479
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 22,
+   "photos": 7,
+   "fee": 0,
+   "words": 79,
+   "gender": "female",
+   "size": "medium",
+   "fur": "short",
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.0,
+   0.32775378362818136,
+   0.6722462163718186
+  ],
+  "rank": 0.7303842562408188
+ },
+ {
+  "profile": {
+   "species": "dog",
+   "age": 99,
+   "photos": 7,
+   "fee": 0,
+   "words": 80,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "bands": [
+   0.0,
+   0.0,
+   0.3399120388067157,
+   0.4045490033895914,
+   0.25553895780369296
+  ],
+  "rank": 0.3175220456150243
+ },
+ {
+  "profile": {
+   "species": "cat",
+   "age": 26,
+   "photos": 8,
+   "fee": 150,
+   "words": 30,
+   "gender": "mixed",
+   "size": "small",
+   "fur": "short",
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "bands": [
+   0.0008223128208091202,
+   0.0033471980881664273,
+   0.018462443807930006,
+   0.04826504556091131,
+   0.9291029997221831
+  ],
+  "rank": 0.936463684845289
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "pets": 14993,
+ "rescuers": 5595,
+ "bandRates": [
+  0.0273,
+  0.2061,
+  0.2693,
+  0.2174,
+  0.2799
+ ],
+ "model": {
+  "rps": 0.5932,
+  "aucLong": 0.7268,
+  "longInTopFifth": 0.5464,
+  "brierLong": 0.1748
+ },
+ "ci95": {
+  "rps": [
+   0.5815,
+   0.6049
+  ],
+  "aucLong": [
+   0.7157,
+   0.7381
+  ],
+  "longInTopFifth": [
+   0.5111,
+   0.5815
+  ],
+  "topFifthGainOverAge": [
+   0.1033,
+   0.1484
+  ]
+ },
+ "baselineAge": {
+  "rps": 0.6313,
+  "aucLong": 0.6443,
+  "longInTopFifth": 0.4193
+ },
+ "baselineRates": {
+  "rps": 0.6586,
+  "longInTopFifth": 0.2799
+ },
+ "calibration": {
+  "predicted": [
+   0.0705,
+   0.1128,
+   0.1456,
+   0.1776,
+   0.2145,
+   0.2593,
+   0.3192,
+   0.3957,
+   0.4871,
+   0.6369
+  ],
+  "actual": [
+   0.07,
+   0.1254,
+   0.1434,
+   0.1988,
+   0.2007,
+   0.2518,
+   0.3333,
+   0.3833,
+   0.488,
+   0.6047
+  ]
+ },
+ "groups": {
+  "cats": {
+   "pets": 6861,
+   "auc": 0.726,
+   "predicted": 0.259,
+   "actual": 0.26
+  },
+  "dogs": {
+   "pets": 8132,
+   "auc": 0.725,
+   "predicted": 0.301,
+   "actual": 0.297
+  },
+  "needs care": {
+   "pets": 515,
+   "auc": 0.73,
+   "predicted": 0.357,
+   "actual": 0.359
+  },
+  "no photos": {
+   "pets": 341,
+   "auc": 0.671,
+   "predicted": 0.614,
+   "actual": 0.625
+  },
+  "older than 4 years": {
+   "pets": 650,
+   "auc": 0.739,
+   "predicted": 0.313,
+   "actual": 0.315
+  }
+ }
+}

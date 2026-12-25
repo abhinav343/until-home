@@ -1,0 +1,350 @@
+[
+ {
+  "id": "kopi",
+  "name": "Kopi",
+  "photo": "photos/kopi.jpg",
+  "w": 640,
+  "h": 427,
+  "story": "Sleeps through most things. Wakes up for rice and for the sound of a gate.",
+  "profile": {
+   "species": "dog",
+   "age": 96,
+   "gender": "male",
+   "size": "medium",
+   "fur": "medium",
+   "photos": 2,
+   "words": 24,
+   "fee": 0,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 31
+  },
+  "credit": {
+   "by": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:009_Sleepy_senior_dog_-_old_mixed_breed_dog_in_Cuba.jpg"
+  }
+ },
+ {
+  "id": "biscuit",
+  "name": "Biscuit",
+  "photo": "photos/biscuit.jpg",
+  "w": 640,
+  "h": 483,
+  "story": "A slow walker with a lot of hair. Good with older people.",
+  "profile": {
+   "species": "dog",
+   "age": 60,
+   "gender": "male",
+   "size": "medium",
+   "fur": "long",
+   "photos": 3,
+   "words": 40,
+   "fee": 0,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 8
+  },
+  "credit": {
+   "by": "Maciek Godlewski",
+   "licence": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:01-Kundel_mixed_breed_dog.jpg"
+  }
+ },
+ {
+  "id": "teh",
+  "name": "Teh Tarik",
+  "photo": "photos/teh.jpg",
+  "w": 640,
+  "h": 359,
+  "story": "Found under a food stall. Leans on your leg when she wants company.",
+  "profile": {
+   "species": "dog",
+   "age": 18,
+   "gender": "female",
+   "size": "medium",
+   "fur": "short",
+   "photos": 1,
+   "words": 12,
+   "fee": 0,
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "credit": {
+   "by": "epSos.de",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sad_dog_looking_into_eyes.jpg"
+  }
+ },
+ {
+  "id": "putih",
+  "name": "Putih",
+  "photo": "photos/putih.jpg",
+  "w": 480,
+  "h": 640,
+  "story": "Has a skin problem that needs treatment before she can go to a new home.",
+  "profile": {
+   "species": "dog",
+   "age": 9,
+   "gender": "female",
+   "size": "medium",
+   "fur": "short",
+   "photos": 1,
+   "words": 18,
+   "fee": 0,
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "needs care",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "credit": {
+   "by": "Babywiwie",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tasu_kagalon.jpg"
+  }
+ },
+ {
+  "id": "roti",
+  "name": "Roti",
+  "photo": "photos/roti.jpg",
+  "w": 640,
+  "h": 480,
+  "story": "Three months old and into everything. Learning to sit.",
+  "profile": {
+   "species": "dog",
+   "age": 3,
+   "gender": "male",
+   "size": "large",
+   "fur": "medium",
+   "photos": 6,
+   "words": 85,
+   "fee": 0,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "mixed",
+   "waited": 0
+  },
+  "credit": {
+   "by": "Marilyn Peddle",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:01_puppy_portrait_Kim_8_weeks.jpg"
+  }
+ },
+ {
+  "id": "mango",
+  "name": "Mango",
+  "photo": "photos/mango.jpg",
+  "w": 640,
+  "h": 427,
+  "story": "Her owner moved overseas. Calm in the house and gentle with children.",
+  "profile": {
+   "species": "dog",
+   "age": 120,
+   "gender": "female",
+   "size": "large",
+   "fur": "short",
+   "photos": 2,
+   "words": 30,
+   "fee": 0,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "named",
+   "waited": 31
+  },
+  "credit": {
+   "by": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:43_Old_dog_-_senior_labrador_dog_with_collar_resting_on_sidewalk.jpg"
+  }
+ },
+ {
+  "id": "nasi",
+  "name": "Nasi",
+  "photo": "photos/nasi.jpg",
+  "w": 482,
+  "h": 640,
+  "story": "Lives behind a clinic. Comes when called, then pretends he was passing by.",
+  "profile": {
+   "species": "cat",
+   "age": 14,
+   "gender": "male",
+   "size": "medium",
+   "fur": "short",
+   "photos": 2,
+   "words": 15,
+   "fee": 0,
+   "vaccinated": "unsure",
+   "dewormed": "unsure",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "credit": {
+   "by": "Depressedlymotivated",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cat_with_white_fur_and_ginger_ears.jpg"
+  }
+ },
+ {
+  "id": "oyen",
+  "name": "Oyen",
+  "photo": "photos/oyen.jpg",
+  "w": 640,
+  "h": 438,
+  "story": "Likes a warm wall and his own space. Would suit a home with no other cats.",
+  "profile": {
+   "species": "cat",
+   "age": 48,
+   "gender": "male",
+   "size": "medium",
+   "fur": "short",
+   "photos": 3,
+   "words": 35,
+   "fee": 0,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 8
+  },
+  "credit": {
+   "by": "GPS 56 from New Zealand",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ginger_Cat_(15421086046).jpg"
+  }
+ },
+ {
+  "id": "domino",
+  "name": "Domino",
+  "photo": "photos/domino.jpg",
+  "w": 640,
+  "h": 426,
+  "story": "Two months old. Chases leaves, shoelaces and her own tail.",
+  "profile": {
+   "species": "cat",
+   "age": 2,
+   "gender": "female",
+   "size": "small",
+   "fur": "short",
+   "photos": 5,
+   "words": 70,
+   "fee": 0,
+   "vaccinated": "no",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "credit": {
+   "by": "Dimitri Houtteman",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_curious_kitten_(Pixabay).jpg"
+  }
+ },
+ {
+  "id": "ketupat",
+  "name": "Ketupat",
+  "photo": "photos/ketupat.jpg",
+  "w": 640,
+  "h": 443,
+  "story": "Friendly with everyone. Falls asleep on open books.",
+  "profile": {
+   "species": "cat",
+   "age": 5,
+   "gender": "female",
+   "size": "small",
+   "fur": "medium",
+   "photos": 4,
+   "words": 55,
+   "fee": 50,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "credit": {
+   "by": "Sander Hoogendoorn",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_focused_kitten_(Flickr).jpg"
+  }
+ },
+ {
+  "id": "habuk",
+  "name": "Habuk",
+  "photo": "photos/habuk.jpg",
+  "w": 640,
+  "h": 427,
+  "story": "The last one left from his litter. Still on kitten food.",
+  "profile": {
+   "species": "cat",
+   "age": 1,
+   "gender": "male",
+   "size": "small",
+   "fur": "short",
+   "photos": 3,
+   "words": 45,
+   "fee": 0,
+   "vaccinated": "no",
+   "dewormed": "no",
+   "neutered": "no",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 0
+  },
+  "credit": {
+   "by": "ksphotofive",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_seemingly_innocent_kitten_(Pixabay).jpg"
+  }
+ },
+ {
+  "id": "tompok",
+  "name": "Tompok",
+  "photo": "photos/tompok.jpg",
+  "w": 640,
+  "h": 480,
+  "story": "Watches the road from a fence all day. Shy at first.",
+  "profile": {
+   "species": "cat",
+   "age": 72,
+   "gender": "female",
+   "size": "medium",
+   "fur": "medium",
+   "photos": 1,
+   "words": 8,
+   "fee": 0,
+   "vaccinated": "yes",
+   "dewormed": "yes",
+   "neutered": "yes",
+   "health": "healthy",
+   "breed": "domestic",
+   "waited": 31
+  },
+  "credit": {
+   "by": "TechnoKittyCat",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Calico_Cat_Napping_on_Wooden_Fence.jpg"
+  }
+ }
+]

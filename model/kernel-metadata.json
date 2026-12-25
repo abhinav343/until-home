@@ -1,0 +1,16 @@
+{
+ "id": "abhinav3437/until-home-waiting-time",
+ "title": "Until Home waiting time",
+ "code_file": "until-home.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": false,
+ "enable_internet": false,
+ "competition_sources": [
+  "petfinder-ai-fur-good"
+ ],
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
