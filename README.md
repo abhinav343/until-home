@@ -5,6 +5,7 @@ Sponsor one rescue pet's care until it is adopted. You are charged at the end of
 Made for the PetFinder.my AI Fur Good hackathon on Kaggle. It is a demo: the pets are made up and every payment is simulated.
 
 - Try it: https://abhinav343.github.io/until-home/
+- Watch it: https://youtu.be/zJ0WOJtr558 (2 minutes, computer voice)
 - The model and its tests, as a Kaggle notebook: https://www.kaggle.com/code/abhinav3437/until-home-waiting-time
 
 ![The Until Home cover](docs/cover.png)
