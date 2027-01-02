@@ -32,12 +32,12 @@ export function bill(amount, g, { days = 30, checkedIn = true, receipt = false, 
   const care = sen(on * amount * (g.care / g.monthly) * (days / 30)), clinic = on && receipt ? Math.min(sen(amount * (g.clinic / g.monthly)), clinicLeft) : 0;
   return { care, clinic, charged: sen(care + clinic) };
 }
-export const OUTCOMES = ['adopted', 'died', 'silent', 'day100'];
-// Ends a pet's month. Only an adoption can move a sponsorship on, and only day 100 can renew one, each on the sponsor's say-so.
+export const OUTCOMES = ['adopted', 'waiting', 'died', 'silent', 'day100'];
+// Ends a pet's month. A pet that is still waiting keeps its sponsor. Only an adoption can move a sponsorship on, and only day 100 can renew one, each on the sponsor's say-so.
 export function close(s, petId, { outcome, days = 30, receipt = false, nextId = null, renew = false }) {
   if (!OUTCOMES.includes(outcome)) throw new Error('Unknown outcome.');
   if (s.closed[petId] || !s.goals[petId]) return { state: s, charged: 0, moved: 0, ended: 0 };
-  const mine = s.pledges.filter((p) => p.petId === petId), stay = outcome === 'day100' && renew;
+  const mine = s.pledges.filter((p) => p.petId === petId), stay = outcome === 'waiting' || (outcome === 'day100' && renew);
   let charged = 0, moved = 0, ended = 0, clinicLeft = clinicDue(s, petId);
   for (const p of mine) { const b = bill(p.amount, s.goals[petId], { days, receipt, clinicLeft, checkedIn: outcome !== 'silent' }); charged += b.charged; clinicLeft -= b.clinic; }
   charged = Math.round(charged * 100) / 100;

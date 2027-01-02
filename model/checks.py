@@ -24,6 +24,12 @@ def main():
     R={'as listed':P[:,4],'pet facts, same model':Q[:,4],'pet facts, refit':D[:,4],'species and age':B[:,4]}
     out['ranking']={k:dict(auc=round(roc_auc_score(long,s),4),topFifth=round(long[top(s,A)].mean(),4),ci=ci(lambda w,s=s:long[top(s,w)].mean()),
         gain=ci(lambda w,s=s:long[top(s,w)].mean()-long[top(B[:,4],w)].mean())) for k,s in R.items()}
+    # which pets a list would put first, and how many days of care a sponsor of each would really have covered
+    raw=pd.read_csv('data/petfinder-adoption-prediction/train/train.csv'); real=DAYS[y]; tie=np.random.default_rng(1).random(n)
+    L={'this ranking':Q[:,4],'species and age':B[:,4],'most photos first':raw.PhotoAmt.to_numpy()+tie,'youngest first':-raw.Age.to_numpy()+tie}
+    out['lists']={k:dict(waitedLong=round(long[top(s,A)].mean(),4),reached=round(long[top(s,A)].sum()/long.sum(),4),careDays=round(real[top(s,A)].mean(),1),
+        ciCareDays=ci(lambda w,s=s:real[top(s,w)].mean())) for k,s in L.items()}
+    out['lists']['at random']=dict(waitedLong=round(long.mean(),4),reached=.2,careDays=round(real.mean(),1),ciCareDays=ci(lambda w:real[w].mean()))
     # gaming: every listing one at a time stripped to no photos and one word, or just one photo and short text
     cats={f:sorted(X[f].unique()) for f in FIELDS}; m=fit(X,y,cats); full=m.predict_proba(design(X,cats))[:,4]
     out['gaming']={}

@@ -11,6 +11,7 @@ Until Home asks people to sponsor one rescue pet until it is adopted. The site n
 
 **What I found**
 - Of the 20% of pets ranked first, about 52% really waited over 100 days. Ranking by species and age gets about 42%, and picking at random 28%.
+- If one pet in five can have a sponsor, putting the pets with the most photos first reaches 14% of the ones that wait over 100 days. Picking at random reaches 20%, and this ranking 37%.
 - A budget from the model matches the care those pets needed to within about 4%. The same budget for every pet would leave them about 30% short.
 - My first ranking could be gamed by writing a worse listing. I fixed that, and it cost 2 to 3 points.
 - One idea, spotting dishonest rescuers from their waiting times, raised too many false alarms, so I left it out.
@@ -74,6 +75,20 @@ show(pd.DataFrame(T, index=['ranked probability score (lower is better)', 'AUC, 
 """)
 md("""
 The interval comes from resampling whole rescuers 500 times. The trees get the raw numbers and the exact breed, so the gap between them and the logistic model is what I give up by using the simpler one. I keep the logistic model because it can say which answers moved an estimate, and it is small enough to run in the visitor's browser at no cost.
+
+## Which pets does each list reach?
+Any site has to put some pet at the top of the page. Suppose there are sponsors for one pet in five. I compare four simple orders with this ranking and count how many of the pets that waited over 100 days each one reaches. Pets with the same photo count or age are put in random order.
+""")
+py("""
+pets_ = pd.read_csv(PATH); tie = np.random.default_rng(1).random(n); S_ = {'this ranking': P[FACTS][:, 4], 'species and age': base[:, 4], 'most photos first': pets_.PhotoAmt.to_numpy() + tie, 'youngest first': -pets_.Age.to_numpy() + tie}
+pick = lambda s_, w: w[np.argsort(-s_[w], kind='stable')[:len(w)//5]]; T = {}
+for k, s_ in S_.items():
+    t = pick(s_, everyone); lo, hi = ci(lambda w: long[pick(s_, w)].sum() / long[w].sum()); T[k] = [long[t].sum() / long.sum(), f'{lo:.0%} to {hi:.0%}', long[t].mean()]
+T['at random'] = [.2, '', long.mean()]; T = pd.DataFrame(T, index=['long-waiting pets reached', '95%', 'really waited, first fifth']).T.sort_values('long-waiting pets reached')
+fig, ax = plt.subplots(figsize=(8, 3)); ax.barh(T.index, T.iloc[:, 0].astype(float), color=['#ff4a1c' if k == 'this ranking' else '#b9b2a6' for k in T.index]); ax.set_xlabel('Share of pets waiting over 100 days that get a sponsor'); plt.tight_layout(); plt.show(); show(T)
+""")
+md("""
+Putting the pets with the most photos or the youngest pets first does worse than chance, because those pets are adopted sooner. This shows who each list would reach. It does not show that a sponsor changes how long a pet waits.
 
 ## Can a rescuer cheat the ranking?
 In my first version the pets with the longest predicted wait came first, using the whole listing. Then a rescuer could move a pet up by removing photos. Here I strip every listing to one photo and fewer than 10 words and see how far it climbs.

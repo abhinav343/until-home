@@ -49,6 +49,53 @@
    ]
   }
  },
+ "lists": {
+  "this ranking": {
+   "waitedLong": 0.5217,
+   "reached": 0.3726,
+   "careDays": 68.2,
+   "ciCareDays": [
+    65.9675,
+    70.3592
+   ]
+  },
+  "species and age": {
+   "waitedLong": 0.4193,
+   "reached": 0.2995,
+   "careDays": 58.7,
+   "ciCareDays": [
+    56.8186,
+    60.7776
+   ]
+  },
+  "most photos first": {
+   "waitedLong": 0.1931,
+   "reached": 0.138,
+   "careDays": 44.1,
+   "ciCareDays": [
+    41.9365,
+    46.5385
+   ]
+  },
+  "youngest first": {
+   "waitedLong": 0.1604,
+   "reached": 0.1146,
+   "careDays": 36.5,
+   "ciCareDays": [
+    34.2623,
+    38.2848
+   ]
+  },
+  "at random": {
+   "waitedLong": 0.2799,
+   "reached": 0.2,
+   "careDays": 47.0,
+   "ciCareDays": [
+    45.4889,
+    48.4671
+   ]
+  }
+ },
  "gaming": {
   "one photo, under 10 words": {
    "oddsUp": 0.0876,
